@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Only PDFs are pushed: ignore LaTeX sources and text files
+*.tex
+*.txt
+
+# In each Week folder, track only PDF and Markdown files
+Week*/**
+!Week*/
+!Week*/*.pdf
+!Week*/*.md
+
+# Editor settings
+.vscode/
