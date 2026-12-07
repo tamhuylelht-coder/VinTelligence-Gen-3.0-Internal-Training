@@ -45,8 +45,9 @@ By the end of this session, you should be able to:
 
 | Material | Where to find it |
 |---|---|
-| Lecture notes and practice workbook (PDF) | [W01_Introduction_to_ML.pdf](W01_Introduction_to_ML.pdf) |
 | Slides | [Week 01 slides](https://vintelligence-internal-training.vercel.app/weeks/w01/#1) |
+| Lecture notes and practice workbook (PDF) | [W01_Introduction_to_ML.pdf](W01_Introduction_to_ML.pdf) |
+| Glossary (PDF) | [glossary.pdf](glossary.pdf) |
 
 ## How to use these materials
 
