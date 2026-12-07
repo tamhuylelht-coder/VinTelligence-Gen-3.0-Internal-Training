@@ -226,11 +226,12 @@ __marimo__/
 *.tex
 *.txt
 
-# In each Week folder, track only PDF and Markdown files
+# In each Week folder, track only PDF, Markdown and Jupyter notebook files
 Week*/**
 !Week*/
 !Week*/*.pdf
 !Week*/*.md
+!Week*/*.ipynb
 
 # Editor settings
 .vscode/
