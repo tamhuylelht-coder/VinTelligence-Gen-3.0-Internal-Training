@@ -48,6 +48,9 @@ By the end of this session, you should be able to:
 | Slides | [Week 01 slides](https://vintelligence-internal-training.vercel.app/weeks/w01/#1) |
 | Lecture notes and practice workbook (PDF) | [W01_Introduction_to_ML.pdf](W01_Introduction_to_ML.pdf) |
 | Glossary (PDF) | [glossary.pdf](glossary.pdf) |
+| Lab Notebook | [Open in Google Colab](https://colab.research.google.com/drive/1w6TA4t1-Erd7PU-FSXA9DPqb8m9TpPan?usp=sharing) or [W01_Apartment_Prices.ipynb](W01_Apartment_Prices.ipynb) |
+
+> **Note:** If you open the notebook in Google Colab, sign in with your Google Account, then choose **File → Save a copy in Drive** so you have your own editable copy.
 
 ## How to use these materials
 
