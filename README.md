@@ -1,4 +1,4 @@
-![VinTelligence Core ML Sessions](assets/readme-banner.png)
+![VinTelligence Core ML Sessions](assets/readme-banner.svg)
 
 # VinTelligence Internal Training: Core Machine Learning Sessions
 

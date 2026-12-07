@@ -1,4 +1,4 @@
-![Week 01: Introduction to Machine Learning](../assets/week01-banner.png)
+![Week 01: Introduction to Machine Learning](../assets/week01-banner.svg)
 
 # Week 01: Introduction to Machine Learning
 
