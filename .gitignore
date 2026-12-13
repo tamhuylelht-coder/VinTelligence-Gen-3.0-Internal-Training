@@ -226,12 +226,20 @@ __marimo__/
 *.tex
 *.txt
 
-# In each Week folder, track only PDF, Markdown and Jupyter notebook files
+# In each Week folder, ignore everything except the main documents
 Week*/**
 !Week*/
-!Week*/*.pdf
-!Week*/*.md
-!Week*/*.ipynb
+!Week 01*/README.md
+!Week 01*/glossary.pdf
+!Week 01*/W01_Apartment_Prices.ipynb
+!Week 01*/W01_Introduction_to_ML.pdf
+!Week 02*/README.md
+!Week 02*/glossary.pdf
+!Week 02*/cheatsheet.pdf
+!Week 02*/W02_Tutorial.ipynb
+!Week 02*/dataset/
+!Week 02*/dataset/**
+!Week 02*/W02_Python_for_ML_and_Data_Prep.pdf
 
 # Editor settings
 .vscode/
