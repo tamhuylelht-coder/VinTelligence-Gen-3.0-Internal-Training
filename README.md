@@ -39,8 +39,7 @@ Follow these steps:
 | Week | Topic | Learning Objectives | Materials |
 | :--: | :---- | :------------------ | :-------- |
 | 01 | Introduction to machine learning | Explain how ML differs from traditional programming; identify datasets, features, targets and predictions; distinguish supervised from unsupervised learning; describe how a model learns by reducing error; explain the ML workflow and why evaluation on unseen data matters; translate a real-world problem into an ML task | [Week 01 README](Week%2001%20-%20Introduction%20to%20Machine%20Learning/README.md) • [Slides](https://vintelligence-internal-training.vercel.app/weeks/w01/#1) |
-| 02 | Python for ML + Exploratory Data Analysis | To be announced | To be released |
-| 02 | Data Preparation & Leakage | To be announced | To be released |
+| 02 | Python for ML, EDA and Data Preparation | Create and manipulate NumPy arrays and pandas DataFrames; inspect a dataset and find missing values; draw and interpret histograms, box plots, scatter plots and correlation matrices; split data into training, validation and test sets; handle missing values, categorical features and feature scaling | [Week 02 README](Week%2002%20-%20Python%20for%20ML%2C%20EDA%2C%20Data%20Exploration%20and%20Data%20Leakage/README.md) • [Slides](https://vintelligence-internal-training.vercel.app/weeks/w02/#1) |
 | 03 | Regression | To be announced | To be released |
 | 04 | Classification & Evaluation | To be announced | To be released |
 | 05 | Tree Models & Ensembles | To be announced | To be released |

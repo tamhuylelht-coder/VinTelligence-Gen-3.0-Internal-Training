@@ -41,7 +41,8 @@ By the end of this session, you should be able to:
 | Lecture notes and practice workbook (PDF) | [W02_Python_for_ML_and_Data_Prep.pdf](W02_Python_for_ML_and_Data_Prep.pdf) |
 | In Class Notebook | [W02_Tutorial.ipynb](W02_Tutorial.ipynb) or [Open in Google Colab](https://colab.research.google.com/drive/1ILP8ia4nOFBsfFCSq4ixyXqTmOJM5OI8?usp=sharing) |
 | Tutorial dataset (CSV) | [dataset/apartments.csv](dataset/apartments.csv) |
-| Lab Notebook | To be released |
+| Lab Notebook | [W02_Lab.ipynb](W02_Lab.ipynb) |
+| Lab dataset (CSV) | [dataset/student_performance.csv](dataset/student_performance.csv) |
 
 > **Note:** `apartments.csv` is a fictional dataset generated for this tutorial. The code examples in the PDF load it with `pd.read_csv("dataset/apartments.csv")`. If you work in Google Colab, upload the file first or adjust the path.
 
