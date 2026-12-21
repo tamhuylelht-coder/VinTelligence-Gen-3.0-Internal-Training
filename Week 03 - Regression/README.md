@@ -42,7 +42,7 @@ By the end of this session, you should be able to:
 | Material | Where to find it |
 |---|---|
 | Lecture notes and practice workbook (PDF) | [W03_Regression.pdf](W03_Regression.pdf) |
-| Lab Notebook | [W03_Lab.ipynb](W03_Lab.ipynb) or [Open in Google Colab](https://colab.research.google.com/drive/1dPYl4fLwbiw-TI9aMkjyBqwjfHph3Ak8?usp=sharing) |
+| Lab Notebook | [W03_Lab.ipynb](W03_Lab.ipynb) or [Open in Google Colab](https://colab.research.google.com/drive/1YgfKW88QeLPbFRQxf3q3mvfL_feoCrZj?usp=sharing) |
 
 More materials will be added later.
 
